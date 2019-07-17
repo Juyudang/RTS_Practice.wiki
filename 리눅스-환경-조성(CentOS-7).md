@@ -1,5 +1,8 @@
-# 리눅스 환경 조성
-## 구글 클라우드 플랫폼을 사용
+
+***
+## 리눅스 환경 조성
+
+[구글 클라우드 플랫폼 사용](https://console.cloud.google.com/?hl=ko)
 
 컴퓨팅
  * Compute Engine
